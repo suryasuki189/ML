@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMGIKI7EfnC3XOudEAYsGl/",
+      "authorship_tag": "ABX9TyNAffwc8fJdYlIFPLnRYmom",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -34,16 +34,16 @@
           "base_uri": "https://localhost:8080/"
         },
         "id": "VVEUiACSMLJg",
-        "outputId": "271236f1-26a3-4dc7-9881-42ae6fbea279"
+        "outputId": "4c8d651c-a2d1-48eb-fa8f-b887d1a77aa6"
       },
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "Slope: 9.999999999999998\n",
-            "Intercept: 10.000000000000007\n",
-            "Predicted Marks: 70.0\n"
+            "Slope: 2.0\n",
+            "Intercept: 0.0\n",
+            "Predicted value: 12.0\n"
           ]
         }
       ],
@@ -52,7 +52,7 @@
         "\n",
         "x = [[1], [2], [3], [4], [5]]\n",
         "\n",
-        "y = [20, 30, 40, 50, 60]\n",
+        "y = [2, 4, 6, 8, 10]\n",
         "model = LinearRegression()\n",
         "model.fit(x,y)\n",
         "m = model.coef_[0]\n",
@@ -60,15 +60,8 @@
         "print(\"Slope:\", m)\n",
         "print(\"Intercept:\", c)\n",
         "prediction = model.predict([[6]])\n",
-        "print(\"Predicted Marks:\", prediction[0])"
+        "print(\"Predicted value:\", prediction[0])"
       ]
-    },
-    {
-      "cell_type": "markdown",
-      "source": [],
-      "metadata": {
-        "id": "VUDTXH6KT579"
-      }
     }
   ]
 }
